@@ -17,10 +17,25 @@ protected as intended.
 Read Apache configurations and understand how URL mappings and filesystem
 paths affect resource accessibility.
 
+## Provided files
+
+You receive the following files and directories:
+
+- `docker-compose.yml`
+- `Dockerfile`
+- `apache/httpd.conf`
+- `web/`
+- `hints.md`
+
+The Docker image is built from the provided `Dockerfile`. The flag is placed
+into the container during the build process and is not included in the files
+you are expected to inspect directly.
+
 ## Requirements
 
 - Docker with Docker Compose
 - A web browser
+- Optional: `curl` for testing HTTP requests
 
 ## Start
 
@@ -32,9 +47,11 @@ docker compose -f challenges/apache-path-traversal/docker-compose.yml up --build
 
 ## Access and objective
 
-The portal is available locally at <http://127.0.0.1:8080>. The flag is
-intended only for the local challenge environment. Do not use real credentials
-or data from other systems.
+The portal is available locally at <http://127.0.0.1:8080>.
+
+Your goal is to retrieve the flag stored outside the public web root. The flag
+is intended only for the local challenge environment. Do not use real
+credentials or data from other systems.
 
 ## Stop and cleanup
 
