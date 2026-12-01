@@ -8,14 +8,22 @@ file with three progressive hints.
 
 | Challenge | Category | Difficulty |
 | --- | --- | --- | 
-| [Apache Path Traversal](challenges/apache-path-traversal/README.md) | Web | TBD | 
+| [Apache Path Traversal](challenges/apache-path-traversal/README.md) | Web | Medium |
+| [Nova Robotics - Lost Wiki Password](challenges/challenge_crypt_Easy/README.md) | Cryptography | Easy |
+| [Hidden Evidence](challenges/hiddenEvidence-easy/README.md) | Forensics | Easy |
+| [Picture This](challenges/picture-this/README.md) | Forensics | Easy |
+| [Suspicious File Transfer](challenges/suspiciousFileTransfer-medium/README.md) | Network | Medium |
 
 Each challenge's hints are in its `hints.md` file. If you want to solve a
 challenge without help, read them only when needed.
 
 ## Requirements
 
-- [Docker](https://docs.docker.com/get-docker/) with Docker Compose
+- Requirements depend on the selected challenge.
+- Challenges marked for Docker require [Docker](https://docs.docker.com/get-docker/)
+  with Docker Compose.
+- Most file-analysis challenges require only a Linux terminal and common tools
+  such as `file`, `unzip`, `binwalk`, or `fcrackzip`.
 
 
 ## Contributing a challenge
