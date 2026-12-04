@@ -14,6 +14,7 @@ file with three progressive hints.
 | [Picture This](challenges/picture-this/README.md) | Forensics | Easy |
 | [Suspicious File Transfer](challenges/suspiciousFileTransfer-medium/README.md) | Network | Medium |
 | [SensorNet Status Page] | Web | Medium |
+| [The Forgotten Debian Server] | Cryptography | Medium |
 
 Each challenge's hints are in its `hints.md` file. If you want to solve a
 challenge without help, read them only when needed.
