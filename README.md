@@ -13,6 +13,7 @@ file with three progressive hints.
 | [Hidden Evidence](challenges/hiddenEvidence-easy/README.md) | Forensics | Easy |
 | [Picture This](challenges/picture-this/README.md) | Forensics | Easy |
 | [Suspicious File Transfer](challenges/suspiciousFileTransfer-medium/README.md) | Network | Medium |
+| [SensorNet Status Page] | Web | Medium |
 
 Each challenge's hints are in its `hints.md` file. If you want to solve a
 challenge without help, read them only when needed.
@@ -47,3 +48,5 @@ Challenges are intentionally vulnerable and are meant only for a local,
 authorized learning environment. Do not expose them to the public internet.
 Never commit real credentials, personal data, or production secrets; flags
 must be synthetic values created specifically for the challenge.
+
+
