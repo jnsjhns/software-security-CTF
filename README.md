@@ -9,10 +9,10 @@ file with three progressive hints.
 | Challenge | Category | Difficulty |
 | --- | --- | --- | 
 | [Apache Path Traversal](challenges/apache-path-traversal/README.md) | Web | Medium |
-| [Nova Robotics - Lost Wiki Password](challenges/challenge_crypt_Easy/README.md) | Cryptography | Easy |
-| [Hidden Evidence](challenges/hiddenEvidence-easy/README.md) | Forensics | Easy |
-| [Picture This](challenges/picture-this/README.md) | Forensics | Easy |
-| [Suspicious File Transfer](challenges/suspiciousFileTransfer-medium/README.md) | Network | Medium |
+| [Nova Robotics - Lost Wiki Password](challenges/easy/challenge_crypt/README.md) | Cryptography | Easy |
+| [Hidden Evidence](challenges/easy/hiddenEvidence/README.md) | Forensics | Easy |
+| [Picture This](challenges/backlog/picture-this/README.md) | Forensics | Easy |
+| [Suspicious File Transfer](challenges/medium/suspiciousFileTransfer/README.md) | Network | Medium |
 | [SensorNet Status Page] | Web | Medium |
 | [The Forgotten Debian Server] | Cryptography | Medium |
 | [Vulnerable Struts Apps] | Web | Hard |

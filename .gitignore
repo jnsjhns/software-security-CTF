@@ -1,6 +1,6 @@
 .idea/
-challenges/hiddenEvidence-easy/generate
-/challenges/suspiciousFileTransfer-medium/generate/
+challenges/easy/hiddenEvidence/generate
+/challenges/medium/suspiciousFileTransfer/generate/
 
 # Python
 *.pyc
