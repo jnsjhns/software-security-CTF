@@ -1,1 +1,1 @@
-FLAG{legacy_alias_paths_are_not_private}
+ISEP{the_hidden_archive_whispers}
