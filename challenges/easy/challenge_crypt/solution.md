@@ -76,5 +76,6 @@ Files to keep private:
 
 - `gen.py`
 - `solution.md`
+- `create.md`
 
 Always test the challenge from the original file before distributing it to participants.
