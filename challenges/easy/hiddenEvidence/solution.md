@@ -4,7 +4,7 @@
 
 - **Category:** Forensics
 - **Difficulty:** Easy
-- **Flag:** `CTF{metadata_leaks_secrets}`
+- **Flag:** `ISEP{metadata_leaks_secrets}`
 - **Supported Platforms:** Windows, Linux, macOS
 
 ## 1. Security Concept
@@ -15,24 +15,7 @@ In this challenge, the flag is embedded in the PNG textual metadata field `Comme
 
 ## 2. Prerequisites
 
-**Required tool:** ExifTool
-
-Installation depends on the operating system:
-
-**Linux (Ubuntu/Debian):**
-```bash
-sudo apt update
-sudo apt install libimage-exiftool-perl
-```
-
-**Windows:**
-
-Download ExifTool from https://exiftool.org/ and follow the official Windows installation instructions. Ensure that `exiftool.exe` is accessible from PowerShell, either through its full path or via the system PATH.
-
-**macOS (Homebrew):**
-```bash
-brew install exiftool
-```
+**Required tool:** ExifTool or other metadata extraction tool
 
 ## 3. Step-by-Step Solution
 
@@ -44,7 +27,9 @@ The image contains an internal security report but no visible flag.
 
 ### Step 2 — Analyze Metadata
 
-Open a terminal in the directory containing `evidence.png`.
+Analyse the image's metadata using a metadata extraction tool.
+
+Via ExifTool: Open a terminal in the directory containing `evidence.png`.
 
 **Linux / macOS:**
 ```bash
@@ -63,7 +48,7 @@ Both commands display the image's metadata.
 Look for the `Comment` field:
 
 ```text
-Comment : CTF{metadata_leaks_secrets}
+Comment : ISEP{metadata_leaks_secrets}
 ```
 
 Alternatively, retrieve only that field:
@@ -82,21 +67,9 @@ exiftool.exe -Comment .\evidence.png
 
 The recovered flag is:
 
-`CTF{metadata_leaks_secrets}`
+`ISEP{metadata_leaks_secrets}`
 
 Submit it to the CTF platform.
-
-## 4. Alternative Solution
-
-Because the flag is stored as an uncompressed PNG text metadata entry, it may also be recovered using a tool that extracts printable strings, such as GNU `strings`.
-
-On systems where GNU `strings` is installed:
-
-```bash
-strings evidence.png
-```
-
-This method is not guaranteed for all PNG metadata encodings, but works with the uncompressed textual metadata used in this implementation.
 
 ## 5. Difficulty Justification
 

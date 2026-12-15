@@ -2,7 +2,7 @@
 
 **Category:** Forensics  
 **Difficulty:** Easy  
-**Flag Format:** `CTF{...}`
+**Flag Format:** `ISEP{...}`
 
 ## Scenario
 
