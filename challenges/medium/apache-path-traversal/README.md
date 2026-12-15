@@ -3,7 +3,7 @@
 | Property | Value |
 | --- | --- |
 | Category | Web |
-| Difficulty | TBD |
+| Difficulty | Medium |
 | Environment | Docker Compose, Apache |
 
 ## Description
