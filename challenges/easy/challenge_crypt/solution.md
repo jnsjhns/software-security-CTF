@@ -56,11 +56,11 @@ The original message is:
 
 Nova Robotics - Wiki password reminder.  
 The internal wiki password is stored safely.  
-Flag: ISEP{hello_2027_}
+Flag: ISEP{congrats_you_found_me}
 
 ## Flag
 
-`ISEP{hello_isep_2026}`
+`ISEP{congrats_you_found_me}`
 
 
 
@@ -74,7 +74,7 @@ Files to distribute:
 Files to keep private:
 
 - `gen.py`
-- `hints.md` (unless hints are requested)
+- `hints.md`
 - `solution.md`
 
 Always test the challenge from the original file before distributing it to participants.
