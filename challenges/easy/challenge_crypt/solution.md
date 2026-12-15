@@ -70,11 +70,11 @@ Files to distribute:
 
 - `note.enc`
 - `README.md`
+- `hints.md`
 
 Files to keep private:
 
 - `gen.py`
-- `hints.md`
 - `solution.md`
 
 Always test the challenge from the original file before distributing it to participants.
