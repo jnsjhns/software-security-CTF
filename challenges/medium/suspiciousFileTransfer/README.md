@@ -2,7 +2,7 @@
 
 **Category:** Network  
 **Difficulty:** Medium  
-**Flag format:** `CTF{...}`
+**Flag format:** `ISEP{...}`
 
 ## Scenario
 

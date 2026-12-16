@@ -1,17 +1,14 @@
-# Hidden Evidence — Hints
+# Hidden Evidence - Hints
 
-**Category:** Forensics  
-**Difficulty:** Easy
-
-### Hint 1 — Where to Look
+### Hint 1
 
 Not everything an image contains is visible when you open it.
 
-### Hint 2 — What to Investigate
+### Hint 2
 
 Image files can contain additional information beyond their pixels. Have you checked the file's metadata?
 
-### Hint 3 — Which Tool to Use
+### Hint 3
 
 Try inspecting the image with a metadata analysis tool such as `exiftool`.
 

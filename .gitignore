@@ -1,6 +1,7 @@
 .idea/
 challenges/easy/hiddenEvidence/generate
 /challenges/medium/suspiciousFileTransfer/generate/
+/challenges/hard/restrictedMaintenance/generate/
 
 # Python
 *.pyc

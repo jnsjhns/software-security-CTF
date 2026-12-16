@@ -1,4 +1,4 @@
-# Hidden Evidence — Creation and Design Decisions
+# Hidden Evidence - Creation and Design Decisions
 
 **Category:** Forensics  
 **Difficulty:** Easy  

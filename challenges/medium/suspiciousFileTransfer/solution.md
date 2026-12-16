@@ -1,4 +1,4 @@
-# Solution — Suspicious File Transfer
+# Solution - Suspicious File Transfer
 
 ## Tools Required
 
@@ -87,45 +87,12 @@ Output:
 ```
 CONFIDENTIAL INCIDENT REPORT
 Case ID: 8031
-Incident token: CTF{reconstruct_the_compressed_transfer}
+Incident token: ISEP{reconstruct_the_compressed_transfer}
 Record 000: event=XXXXX status=XXXX
 ...
 ```
 
-**Flag:** `CTF{reconstruct_the_compressed_transfer}`
-
----
-
-## Solution Method 2: Automated Python Script
-
-For solution verification, use the included `extractAndGlue.py` script (located in `generate/` directory, **not provided to participants**):
-
-```bash
-cd generate/
-python3 extractAndGlue.py
-```
-
-The script:
-1. Reads the PCAP file
-2. Filters HTTP POST requests with `X-Upload-ID: a7f39c`
-3. Extracts body fragments and sorts by `X-Part` number
-4. Reassembles and decompresses the data
-5. Displays the flag
-
-**Script output:**
-```
-[*] Extracting fragments from PCAP...
-[+] Found 5 fragments
-[*] Reassembling and decompressing...
-============================================================
-CONFIDENTIAL INCIDENT REPORT
-Case ID: 8031
-Incident token: CTF{reconstruct_the_compressed_transfer}
-...
-============================================================
-
-[+] FLAG FOUND: CTF{reconstruct_the_compressed_transfer}
-```
+**Flag:** `ISEP{reconstruct_the_compressed_transfer}`
 
 ---
 
