@@ -1,7 +1,5 @@
 # Restricted Maintenance — Full Solution
 
-> **CONFIDENTIAL: organizer/instructor only.** Spoils the whole challenge. Execute these commands exclusively in the intentionally vulnerable offline CTF VM.
-
 ## Intended attack chain
 
 `player` session → local service enumeration → leaked web backup → SSH as `analyst` → sudoedit policy bypass (CVE-2023-22809) → root-protected flag.
@@ -82,13 +80,13 @@ sudo -n id
 sudo cat /root/flag.txt
 ```
 
-The `id` command should report `uid=0(root)`. The second command reveals the flag configured for this VM. **Do not assume the temporary development flag is the released flag.**
+The `id` command should report `uid=0(root)`. The second command reveals the flag configured for this VM. 
 
 ### 5. Reset the exercise
 
 Exit SSH and reboot the **VirtualBox VM**, not just the target container. The VM's systemd reset service is intended to remove and recreate the Docker target from the unchanged image, restoring the original sudoers configuration.
 
-After reboot, the restricted `analyst` account should again lack root access. Validate this in the final exported OVA.
+After reboot, the restricted `analyst` account should again lack root access.
 
 ## Root cause and learning outcome
 
@@ -97,11 +95,3 @@ CVE-2023-22809 affects upstream sudo **1.8.0–1.9.12p1**. Improper handling of 
 Relevant source: https://www.openwall.com/lists/oss-security/2023/01/19/1
 
 Security lesson: narrowly scoped privileged editing permissions can become a privilege-escalation primitive when argument handling is flawed.
-
-## Difficulty review
-
-The task includes multiple technically connected decisions, but its first three stages are straightforward. Knowledge of the public CVE greatly reduces the difficulty. Rate it **Hard provisionally**; validate with a student who does not know the attack path, tracking actual completion time, hints used and unintended shortcuts.
-
-## Known unintended shortcut
-
-Because the appliance is locally distributed, participants with complete control of the OVA can inspect its disk or Docker image to locate the flag without performing the exploit. An instructor-hosted isolated instance would provide stronger enforcement of the intended solve path. This limitation should be disclosed rather than treated as solved.

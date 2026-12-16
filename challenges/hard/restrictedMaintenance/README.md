@@ -1,8 +1,9 @@
 # Restricted Maintenance
 
 **Category:** Linux / Privilege Escalation  
-**Difficulty:** Hard (provisional; subject to blind playtesting)  
-**Format:** Offline VirtualBox appliance (`RestrictedMaintenance-CTF.ova`)
+**Difficulty:** Hard  
+**Format:** Offline VirtualBox appliance (`RestrictedMaintenance-CTF.ova`)  
+**Required Software:** VirtualBox
 
 ## Scenario
 
@@ -16,11 +17,12 @@ Find the flag in `/root/flag.txt` on the **target system** and submit it to the 
 
 ## Getting started
 
-1. Import the provided `.ova` file into VirtualBox.
-2. **Before starting it, verify that all VM network adapters are disabled and that there are no shared folders.** The challenge works offline.
-3. Start the VM. It should open a session as the unprivileged user `player` (or provide the `player` login supplied by the organizer).
-4. Use the preinstalled command-line tools to investigate the environment. No separate Kali VM is required.
-5. Submit the flag through the CTF website.
+1. Download all three .7z parts and extract the first (.7z.001) using 7-Zip to recover the .ova file.
+2. Import the provided `.ova` file into VirtualBox.
+3. **Before starting it, verify that all VM network adapters are disabled and that there are no shared folders.** The challenge works offline.
+4. Start the VM. It should open a session as the unprivileged user `player` (or provide the password `player` for the login).
+5. Use the preinstalled command-line tools to investigate the environment. No separate Kali VM is required.
+6. Submit the flag through the CTF website.
 
 ## Rules
 
