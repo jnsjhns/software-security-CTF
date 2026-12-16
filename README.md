@@ -1,54 +1,49 @@
-# Software Security - Capture the Flag
+# Software Security
 
-A shared repository for security and CTF challenges. Each challenge lives in
-its own folder under `challenges/` and includes a description and a separate
-file with three progressive hints.
+- **Course:** Software Security [II.3524 - Sécurité Logicielle]
+- **Institution:** ISEP Paris
+
+This repository is maintained by our study team for the Software Security
+course. It contains six practical CTF-style challenges covering cryptography,
+forensics, web security, network analysis, and Linux security.
 
 ## Challenges
 
-| Challenge | Category | Difficulty |
-| --- | --- | --- | 
-| [Apache Path Traversal](challenges/apache-path-traversal/README.md) | Web | Medium |
-| [Nova Robotics - Lost Wiki Password](challenges/easy/challenge_crypt/README.md) | Cryptography | Easy |
-| [Hidden Evidence](challenges/easy/hiddenEvidence/README.md) | Forensics | Easy |
-| [Picture This](challenges/backlog/picture-this/README.md) | Forensics | Easy |
-| [Suspicious File Transfer](challenges/medium/suspiciousFileTransfer/README.md) | Network | Medium |
-| [SensorNet Status Page] | Web | Medium |
-| [The Forgotten Debian Server] | Cryptography | Medium |
-| [Vulnerable Struts Apps] | Web | Hard |
+| Difficulty | Challenge | Topic |
+| --- | --- | --- |
+| Easy | [Nova Robotics - Lost Wiki Password](challenges/easy/challenge_crypt/README.md) | Cryptography |
+| Easy | [Hidden Evidence](challenges/easy/hiddenEvidence/README.md) | Forensics |
+| Medium | [Apache Path Traversal](challenges/medium/apache-path-traversal/README.md) | Web security |
+| Medium | [Suspicious File Transfer](challenges/medium/suspiciousFileTransfer/README.md) | Network forensics |
+| Hard | [Vulnerable Struts Apps](challenges/hard/struts2-s2-045/README.md) | Web security |
+| Hard | [Restricted Maintenance](challenges/restrictedMaintenance/README.md) | Linux security |
 
-Each challenge's hints are in its `hints.md` file. If you want to solve a
-challenge without help, read them only when needed.
+## Getting Started
 
-## Requirements
+1. Clone the repository.
+2. Choose a challenge and read its `README.md`.
+3. Follow the setup instructions for that challenge.
+4. Use the `hints.md` file if you need guidance.
 
-- Requirements depend on the selected challenge.
-- Challenges marked for Docker require [Docker](https://docs.docker.com/get-docker/)
-  with Docker Compose.
-- Most file-analysis challenges require only a Linux terminal and common tools
-  such as `file`, `unzip`, `binwalk`, or `fcrackzip`.
+Requirements vary by challenge. Some require Docker or VirtualBox; others use
+files that can be analyzed with common tools such as Wireshark, `file`, or
+CyberChef.
 
+## Repository Structure
 
-## Contributing a challenge
+```text
+challenges/
+  easy/
+  medium/
+  hard/
+  backlog/
+```
 
-1. Choose a unique, lowercase folder name with hyphens, for example
-   `challenges/my-new-topic/`.
-2. Copy `README.md` and `hints.md` from
-   [`templates/challenge/`](templates/challenge/).
-3. Add the challenge files (such as source code, configuration, or container
-   files) to the same folder.
-4. Add an entry to the challenge table above.
-5. Review the checklist in [CONTRIBUTING.md](CONTRIBUTING.md) before opening a
-   pull request.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for details on folder names, hints, and
-the team workflow.
+The `backlog/` directory contains additional challenge ideas and work in
+progress. These are separate from the six challenges listed above.
 
 ## Safety
 
-Challenges are intentionally vulnerable and are meant only for a local,
-authorized learning environment. Do not expose them to the public internet.
-Never commit real credentials, personal data, or production secrets; flags
-must be synthetic values created specifically for the challenge.
-
-
+Challenges may contain intentionally vulnerable software. Run them only in
+their documented, isolated environments, and do not expose them to the public
+internet. Keep the Restricted Maintenance virtual machine offline.

@@ -2,21 +2,19 @@
 
 ## Story
 
-Nova Robotics is a fictional startup that has lost the password to its internal wiki.
+Nova Robotics, a fictional technology startup specializing in robotics and automation, has lost access to its internal wiki.
 
-An intern claims that he saved a reminder in a note, using a secret cipher he invented himself.
+An intern claims he saved an important reminder in an encrypted file called note.enc, using a cipher he created himself.
 
-Unfortunately, the only remaining file is `note.enc`.
+The encryption method is unknown, and no documentation is available.
 
-The note seems unreadable, but maybe it contains more information than it appears...
-
-Can you recover the hidden message and find the flag?
+Your task is to decrypt the file, recover the hidden message, and find the flag.
 
 ## Challenge Information
 
 - **Category:** Cryptography
 - **Difficulty:** Easy
-- **File provided:** `note.enc`
+- **File provided:** `note.enc` and `hints.md`
 - **Flag format:** `ISEP{...}`
 
 ## Objective
