@@ -2,6 +2,9 @@
 challenges/easy/hiddenEvidence/generate
 /challenges/medium/suspiciousFileTransfer/generate/
 /challenges/hard/restrictedMaintenance/generate/
+*.ova
+*.tar
+*.7z
 
 # Python
 *.pyc
